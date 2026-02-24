@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="light-theme">
+    <nav class="navbar">
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+         <!-- <button id="theme-toggle" class="theme-btn"> -->
+    <!-- <i id="theme-icon" class="fa-solid fa-moon"></i> -->
+                      </button>
+        <div class="logo">PORTFOLIO<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <!-- <div class="theme-switch"><i id="theme-icon" class="fa-solid fa-moon"></i></div> -->
+    </nav>
+
+    <main class="container">
+        <section class="contact-section reveal">
+            <h2>Get In Touch</h2>
+            <p>Have a project in mind? Let's talk about it.</p>
+
+            <form id="contactForm" class="glass-form">
+                <div class="input-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="Your Name">
+                </div>
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="email@example.com">
+                </div>
+                <div class="input-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" required placeholder="How can I help you?"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" required placeholder="Your Location">
+                </div>
+                <button type="submit" class="btn primary">Send Message</button>
+                <div id="form-feedback"></div>
+            </form>
+            <p>
+  📧 Email:
+  <a href="mailto:fouzyshaban@gmail.com">fouzyshaban@gmail.com</a>
+</p>
+        </section>
+    </main>
+
+    <script src="../Js/contact.js"></script>
+</body>
+</html>
